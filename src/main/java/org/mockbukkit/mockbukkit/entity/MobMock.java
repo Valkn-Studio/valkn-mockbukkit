@@ -29,6 +29,7 @@ public abstract class MobMock extends LivingEntityMock implements Mob
 	private LivingEntity target;
 	private final PathfinderMock pathfinder = new PathfinderMock(this);
 	private boolean persistenceRequired;
+	private final PathfinderMock pathfinder = new PathfinderMock(this);
 
 	/**
 	 * Constructs a new {@link MobMock} on the provided {@link ServerMock} with a specified {@link UUID}.

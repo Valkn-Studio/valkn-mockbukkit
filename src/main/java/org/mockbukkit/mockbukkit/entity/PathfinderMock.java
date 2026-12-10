@@ -77,6 +77,7 @@ public class PathfinderMock implements Pathfinder
 	public @Nullable PathResult findPath(@NotNull Location location, int radius)
 	{
 		Preconditions.checkNotNull(location, "Location cannot be null");
+		Preconditions.checkArgument(radius>= 0, "Reach range can not be negative");
 		if (!Objects.equals(location.getWorld(), entity.getWorld()))
 		{
 			return null;
@@ -88,6 +89,7 @@ public class PathfinderMock implements Pathfinder
 	public @Nullable PathResult findPath(@NotNull Entity target, int radius)
 	{
 		Preconditions.checkNotNull(target, "Target cannot be null");
+		Preconditions.checkArgument(radius>= 0, "Reach range can not be negative");
 		return findPath(target.getLocation(), radius);
 	}
 

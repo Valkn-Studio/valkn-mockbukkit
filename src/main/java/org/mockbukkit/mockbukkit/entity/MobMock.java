@@ -27,6 +27,7 @@ public abstract class MobMock extends LivingEntityMock implements Mob
 	private boolean aware = true;
 	private boolean leftHanded;
 	private LivingEntity target;
+	private final PathfinderMock pathfinder = new PathfinderMock(this);
 	private boolean persistenceRequired;
 	private final PathfinderMock pathfinder = new PathfinderMock(this);
 
